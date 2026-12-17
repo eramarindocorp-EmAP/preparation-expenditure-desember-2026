@@ -1,0 +1,51 @@
+========================================================================
+PANDUAN DEPLOY DASHBOARD INTERAKTIF KE GOOGLE APPS SCRIPT (LINK LANGSUNG)
+ERAMARINDO CORPORATION — PREPARATION EXPENDITURE DESEMBER 2026
+========================================================================
+
+Paket ini berisi:
+1. Code.gs     -> Backend Google Apps Script + sinkronisasi otomatis Google Sheets
+2. index.html  -> Dashboard Interaktif lengkap (dengan logo resmi EmAP)
+
+LANGKAH-LANGKAH (TANPA CODING / TANPA CLI):
+
+Langkah 1: Buka Google Apps Script
+- Buka browser dan masuk ke: https://script.google.com
+- Klik tombol "+ Proyek baru" (New project).
+- Ubah judul proyek di kiri atas menjadi: Eramarindo Budget Dashboard Dec 2026.
+
+Langkah 2: Isi File Code.gs
+- Klik file "Code.gs" di panel kiri.
+- Hapus kode bawaan yang ada.
+- Buka file "Code.gs" dari paket ZIP ini, salin SEMUA isinya, lalu tempel (paste) ke editor.
+- Tekan Ctrl+S (Simpan).
+
+Langkah 3: Buat File index.html
+- Di panel kiri, klik ikon "+" di samping menu "File" -> pilih "HTML".
+- Beri nama persis: index  (nanti otomatis menjadi index.html).
+- Hapus kode HTML bawaan di editor.
+- Buka file "index.html" dari paket ZIP ini, salin SEMUA isinya, lalu tempel (paste) ke editor.
+- Tekan Ctrl+S (Simpan).
+
+Langkah 4: Buat Database Google Sheets Otomatis (Cukup 1x)
+- Di bar atas editor, pilih fungsi: setupSpreadsheet
+- Klik tombol "Jalankan" (Run).
+- Saat muncul permintaan izin (Authorization required):
+  1. Klik "Tinjau izin" (Review permissions)
+  2. Pilih akun Google Anda
+  3. Klik "Lanjutan" (Advanced) -> "Buka Eramarindo Budget Dashboard Dec 2026 (tidak aman)"
+  4. Klik "Izinkan" (Allow)
+- Google Sheet baru otomatis dibuat dengan tab Budget_Register (67 item) & Timeline_60D (35 aktivitas)!
+
+Langkah 5: Deploy untuk Mendapatkan Link Langsung (URL Web App)
+- Klik tombol biru "Terapkan" (Deploy) di pojok kanan atas -> "Deployment baru" (New deployment).
+- Klik ikon roda gigi di samping "Pilih jenis" -> pilih "Aplikasi Web" (Web app).
+- Isi pengaturan:
+  * Deskripsi: Eramarindo Dashboard Dec 2026 v1
+  * Jalankan sebagai: Saya (email Anda)
+  * Siapa yang memiliki akses: Siapa saja (Anyone)  [atau Hanya saya jika privat]
+- Klik "Terapkan" (Deploy).
+- SALIN URL Aplikasi Web yang muncul:
+  https://script.google.com/macros/s/XXXXXXXXXXXX/exec
+
+Selesai! Link tersebut bisa langsung dibuka di HP/laptop dan dibagikan ke tim BOC/BOD. Setiap perubahan Qty, harga, atau status timeline di dashboard akan langsung tersimpan otomatis ke Google Sheets!
